@@ -1725,13 +1725,6 @@
   "dashboard": {
     "snapshots": [
       {
-        "followers_count": 248,
-        "following_count": 440,
-        "tweet_count": 1212,
-        "listed_count": 0,
-        "fetched_at": "2026-09-25T04:32:43.657Z"
-      },
-      {
         "followers_count": 247,
         "following_count": 440,
         "tweet_count": 1212,
@@ -2353,6 +2346,13 @@
         "tweet_count": 1494,
         "listed_count": 0,
         "fetched_at": "2026-12-25T05:33:37.734Z"
+      },
+      {
+        "followers_count": 252,
+        "following_count": 439,
+        "tweet_count": 1496,
+        "listed_count": 0,
+        "fetched_at": "2026-12-26T05:29:31.237Z"
       }
     ]
   }
