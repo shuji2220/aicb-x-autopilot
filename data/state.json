@@ -1729,13 +1729,6 @@
         "following_count": 439,
         "tweet_count": 1212,
         "listed_count": 0,
-        "fetched_at": "2026-10-02T05:13:42.532Z"
-      },
-      {
-        "followers_count": 245,
-        "following_count": 439,
-        "tweet_count": 1212,
-        "listed_count": 0,
         "fetched_at": "2026-10-03T04:56:20.555Z"
       },
       {
@@ -2353,6 +2346,13 @@
         "tweet_count": 1503,
         "listed_count": 0,
         "fetched_at": "2027-01-01T06:18:54.043Z"
+      },
+      {
+        "followers_count": 252,
+        "following_count": 447,
+        "tweet_count": 1503,
+        "listed_count": 0,
+        "fetched_at": "2027-01-02T05:43:58.634Z"
       }
     ]
   }
